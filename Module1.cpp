@@ -173,17 +173,6 @@ bool editTask(){
     }
     return true;
 }
-bool deleteTask()
-{   int id;
-    cout << "Enter the task id : ";
-    cin >> id;
-    int idx = findTaskIndex(id);
-    if (idx == -1)
-    {
-        cout << "Task not found!";
-        return false;
-    }
-}
 bool enterAvailability()
 {
     int days;
